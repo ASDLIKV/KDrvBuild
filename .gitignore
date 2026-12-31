@@ -1,0 +1,25 @@
+# One-shot signing keys and exported certs: generated per setup.bat run, NEVER commit
+KDrvTest-*.pfx
+KDrvTest-*.cer
+cert_state.txt
+*.pfx
+*.cer
+
+# Build products: setup.bat six steps regenerate these
+bin/
+build/
+if/
+*.sys
+*.linktmp
+*.obj
+*.exe
+
+# Temp config and logs
+setup_nosign.cfg
+setup.log
+
+# Windows / U disk extras
+Thumbs.db
+desktop.ini
+autorun.inf
+System Volume Information/
